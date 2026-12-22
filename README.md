@@ -1,6 +1,8 @@
 # spec-rego-entry
 
 [![make.fun · desk-spec-rego-20261218](https://make.fun/badge/desk-spec-rego-20261218.svg)](https://make.fun/bounty/desk-spec-rego-20261218)
+[![rank](https://make.fun/badge/desk-spec-rego-20261218/Hardybooom/spec-rego-entry/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261218)
+[![reward](https://make.fun/badge/desk-spec-rego-20261218/Hardybooom/spec-rego-entry/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261218)
 
 Entry joining the make.fun desk round **Rego in JavaScript desk round:
 Friday 18 December 2026** (`desk-spec-rego-20261218`), part of the `spec-rego` campaign:
